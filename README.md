@@ -181,6 +181,16 @@ Current AI invariants: [`GPT-HANDOFF.md`](./GPT-HANDOFF.md).
 
 A macOS Apple Silicon preview is on [GitHub Releases](https://github.com/rainhuang0220/docxeditor/releases) as **v0.1.0**. That download predates the AI safety work and the authenticated sidecar on `main`. Prefer `npm run dev` for current behavior. A locally built unsigned app is an engineering bundle, not a signed or notarized release.
 
+## Toolkit
+
+| 工具 | 状态 | 简介 | GitHub |
+| --- | --- | --- | --- |
+| PlainList | 稳定发布 (v3.0.0) | 计划清单 | <https://github.com/rainhuang0220/PlainList> |
+| Flow | 🔨 进行中 (30%) | 在线会议 | <https://github.com/rainhuang0220/Flow> |
+| Untitled | 🔨 幻想中 (0%) | 私人网盘 | <https://github.com/rainhuang0220/Untitled> |
+| ***DocxEditor*** | 🔨 进行中 (35%) | 文档编辑器 | <https://github.com/rainhuang0220/docxeditor> |
+| whereToken | 🔨 进行中 (75%) | Token usage dashboard | <https://github.com/rainhuang0220/whereToken> |
+
 ## License
 
 Licensed under the [Apache License 2.0](LICENSE) (`Apache-2.0`).
